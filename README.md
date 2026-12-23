@@ -27,6 +27,26 @@ Use one prompt per clip:
 - GSAP — web motion
 - Web Design Pack — landing page design
 
+## Format video
+
+- Vertikal 9:16.
+- Hook jelas dalam 3 detik pertama.
+
+## Subtitle
+
+- Satu baris yang mudah dibaca di bagian bawah.
+
+## Watermark
+
+- Watermark HIMURA kecil dan transparan di tengah.
+
+## Checklist sebelum upload
+
+- [ ] Wajah konsisten
+- [ ] Tidak dobel
+- [ ] Subtitle tidak dobel
+- [ ] Gerakan halus
+
 ## Contact
 
 Instagram @gilang_ragill · Lynk.id lynk.id/gilangragil
